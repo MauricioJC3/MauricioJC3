@@ -1,254 +1,46 @@
-# 👋 Hi, I'm Mauricio Jiménez Chávez <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50">
+# Hi, I'm Mauricio Jiménez 👋
 
-<div align="center">
+**Backend and systems developer. I run [NexuraGrid](https://github.com/NexuraGrid), based in Medellín, Colombia, where we build custom software, automation and infrastructure, and publish the developer tools we make along the way.**
 
-### 🚀 AI Backend Engineer • Backend Developer • DevOps Enthusiast
+I work mostly in **Go**, **Rust** and **TypeScript**: command-line and desktop tools, APIs, AI agents, and the servers they run on.
 
-*Building intelligent systems, AI-powered automations and self-hosted infrastructure.*
+[🌐 nexuragrid.com](https://nexuragrid.com) · [📚 Documentation](https://nexuragridocs.nexuragrid.com) · [🏢 NexuraGrid on GitHub](https://github.com/NexuraGrid)
 
-</div>
+## Open source you can use
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| [**nxgterm**](https://github.com/NexuraGrid/nxgterm) | Fast, configurable terminal emulator for Linux, macOS and Windows | Rust, wgpu |
+| [**ngmux**](https://github.com/NexuraGrid/ng_mux) | Terminal multiplexer whose sessions survive a reboot, and that shows which AI coding agent is waiting for you | Go |
+| [**nxgans**](https://github.com/NexuraGrid/nxgans) | Declarative server configuration over SSH: describe the state in YAML, see what differs, fix only that | Go |
+| [**CodeNXG**](https://github.com/NexuraGrid/codenxg) | Desktop code editor | Tauri, React, TypeScript |
+| [**arnes**](https://github.com/MauricioJC3/arnes_ng) | AI agent harness for the terminal, where a human approves every tool call | Go |
 
-# 👨‍💻 About Me
+## What I do
 
-I'm passionate about building modern backend systems powered by Artificial Intelligence.
+- **Systems and tools:** terminals, multiplexers and CLIs that run on Linux, macOS and Windows.
+- **Backend:** APIs, integrations and event-driven services.
+- **AI and automation:** agents, MCP servers, LLM integrations, n8n workflows and WhatsApp bots.
+- **Servers:** Linux administration, Docker, reverse proxies, Cloudflare Tunnel and Zero Trust, CI/CD and configuration as code.
 
-I enjoy designing scalable architectures, creating intelligent automations, deploying self-hosted infrastructure and integrating Large Language Models into real-world applications.
+## Tech stack
 
-Currently I'm focused on:
-
-- 🤖 Agentic AI & Multi-Agent Systems
-- ⚡ Backend development with TypeScript, Go and Node.js
-- 🔄 AI-powered automations using n8n
-- 🐳 Self-hosted infrastructure with Docker
-- ☁️ VPS deployments and Linux administration
-- 🧠 AI-assisted software development
-- 🚀 Designing scalable APIs and distributed systems
-
----
-
-# 🚀 Specialties
-
-- 🤖 Artificial Intelligence
-- 🧠 Agentic AI
-- 🔄 Workflow Automation
-- ⚙️ AI Coding Workflows
-- 💬 LLM Integrations
-- 🧩 MCP Servers
-- 🚀 Backend Architecture
-- ☁️ DevOps
-- 🐳 Self-Hosted Infrastructure
-- 🔐 Cloudflare Zero Trust
-- 🖥️ Linux Administration
-- 📦 API Integrations
-
----
-
-# 💻 Programming Languages
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" height="45"/>
-
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Go, Rust, TypeScript, PHP, Python, Vue, React, Svelte, Astro, Laravel, Tauri, PostgreSQL, Redis, Docker, Nginx, Cloudflare, Linux and GitHub Actions" width="440">
+</picture>
 </p>
 
----
-
-# ⚙️ Backend & Frameworks
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" height="45"/>
-
-</p>
-
----
-
-# 🗄️ Databases
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" height="45"/>
-
-</p>
-
----
-
-# 🤖 Artificial Intelligence
-
-### LLM Providers
-
-- OpenAI
-- Anthropic Claude
-- Google Gemini
-- DeepSeek
-
-### AI Development
-
-- Agentic AI
-- Multi-Agent Systems
-- Prompt Engineering
-- Context Engineering
-- AI Coding
-- AI Assisted Development
-- MCP (Model Context Protocol)
-- AI Workflows
-- n8n Automations
-- RAG
-- AI API Integrations
-
----
-
-# ☁️ DevOps & Infrastructure
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" height="45"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" height="45"/>
-
-</p>
-
-### Technologies
-
-- Docker
-- Docker Compose
-- Dev Containers
-- Coolify
-- Cloudflare
-- Cloudflare Tunnel
-- Cloudflare Zero Trust
-- Railway
-- VPS Deployment
-- Linux Server Administration
-- SSH
-- Nginx
-- GitHub Actions
-
----
-
-# 💻 Development Environment
-
-### Editors
-
-- Visual Studio Code
-- Cursor
-- Windsurf
-- Claude Code
-
-### Package Managers & Runtime
-
-- Bun
-- pnpm
-- npm
-
-### API Tools
-
-- Postman
-- Insomnia
-- Bruno
-
-### Version Control
-
-- Git
-- GitHub
-
----
-
-# 🐧 Operating Systems
-
-- Arch Linux
-- Debian
-- Ubuntu
-- PikaOS
-- Windows
-
----
-
-# 💻 Terminal Setup
-
-- WezTerm
-- Warp
-- Fish Shell
-- Bash
-- PowerShell
-
----
-
-# 🌱 Currently Learning
-
-- Advanced AI Agents
-- AI Infrastructure
-- Distributed Systems
-- Event-Driven Architecture
-- Advanced Go
-- Advanced TypeScript
-- AI Video Generation
-- Kubernetes
-
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MauricioJC3&show_icons=true&theme=github_dark"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MauricioJC3&layout=compact&theme=github_dark"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MauricioJC3&theme=github-dark"/>
-
-</p>
-
----
-
-# 📫 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/MauricioJC3">
-
-<img src="https://img.shields.io/github/followers/MauricioJC3?style=for-the-badge&label=GitHub&logo=github">
-
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-## 🚀 Building the future with AI, Automation & Backend Engineering.
-
-⭐ Thanks for visiting my profile!
-
-</div>
+| Area | Technologies |
+|---|---|
+| **Languages** | Go, Rust, TypeScript, JavaScript, PHP, Python, SQL, Shell, PowerShell |
+| **Backend** | Node.js, Laravel, FastAPI, Hono, NATS |
+| **Frontend, desktop and mobile** | Vue, React, Svelte, Astro, Tailwind CSS, Tauri, Wails, React Native |
+| **Data** | PostgreSQL, MySQL, SQLite, Redis, S3-compatible storage |
+| **AI** | Claude, OpenAI, Gemini, DeepSeek, MCP, RAG, n8n |
+| **Infrastructure** | Linux (Arch, Debian, Ubuntu), Docker, Nginx, Cloudflare, Coolify, GitHub Actions |
+
+## Get in touch
+
+Have a project in mind? Write to us through [nexuragrid.com](https://nexuragrid.com). For questions about a tool, open an issue in its repository.
