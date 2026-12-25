@@ -1,4 +1,4 @@
-# Hi, I'm Mauricio Jiménez 👋
+# Hi, I'm Mauricio Jiménez <img src="assets/cat.gif" alt="" width="50">
 
 **Backend and systems developer. I run [NexuraGrid](https://github.com/NexuraGrid), based in Medellín, Colombia, where we build custom software, automation and infrastructure, and publish the developer tools we make along the way.**
 
